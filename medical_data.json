@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Lung cancer symptoms",
+    "question": "What are early signs of lung cancer?",
+    "answer": "Common early signs include persistent cough and chest pain.",
+    "category": "oncology"
+  },
+  {
+    "title": "Headache causes",
+    "question": "What causes headaches?",
+    "answer": "Stress, dehydration, and lack of sleep are common causes.",
+    "category": "neurology"
+  }
+]
